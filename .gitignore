@@ -1,0 +1,17 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Large datasets (mnist_train.csv exceeds GitHub's 100 MiB limit)
+mnist-perceptron-ann-cnn/mnist_train.csv
+mnist-perceptron-ann-cnn/mnist_test.csv
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
